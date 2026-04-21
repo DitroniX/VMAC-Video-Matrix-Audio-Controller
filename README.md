@@ -2,6 +2,8 @@
 
 The VMAC v3 PiHat ifeatures FOUR A/V inputs and ONE A/V output, complete with OSD (On Screen Display).
 
+UPDATE: 20th April 2026.  This evaluation board is no longer supported.
+
 Based on the original HAMKit VMAC AV PiHat v2.4, it is a small board which provides a very flexible Audio and Video Switching Matrix, with on-board DTMF Decoder, OSD Graphics, Video Signal Detectors and EEPROM.
 
 Size 85mm x 56mm x 15mm.  Software is open source.
