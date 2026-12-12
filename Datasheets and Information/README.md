@@ -1,3 +1,35 @@
+# VMAC Video Matrix Audio Controller datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[VMAC Video Matrix Audio Controller documentation](https://ditronix.github.io/projects/vmac/) · [Certification](../Certification/README.md)
+
+## Datasheets, manuals and reference PDFs
+
+- [VMAC PiHat - Matrix Configuration Sheet](VMAC%20PiHat%20-%20Matrix%20Configuration%20Sheet.pdf)
+
+## Board graphics and illustrations
+
+- [2018-06-04 14.33.02](2018-06-04%2014.33.02.jpg)
+- [2018-06-22 21.23.11](2018-06-22%2021.23.11.jpg)
+- [HAMKit-VMAC-PiHat-v2.4-on-Pi3](HAMKit-VMAC-PiHat-v2.4-on-Pi3.jpg)
+- [HAMKit-VMAC-PiHat-v2.4](HAMKit-VMAC-PiHat-v2.4.jpg)
+- [PiHat VMAC 3 - Schematic (Release 3.014)](PiHat%20VMAC%203%20-%20Schematic%20%28Release%203.014%29.png)
+- [VMAC ESP32 and Expansion Prototype](VMAC%20ESP32%20and%20Expansion%20Prototype.jpg)
+- [VMAC ESP32 Expansion Prototype](VMAC%20ESP32%20Expansion%20Prototype.jpg)
+- [VMAC ESP32 Prototype](VMAC%20ESP32%20Prototype.jpg)
+- [VMAC PiHat Final Beta Testing](VMAC%20PiHat%20Final%20Beta%20Testing.jpg)
+- [VMAC PiHat Prototype Testing](VMAC%20PiHat%20Prototype%20Testing.jpg)
+- [VMAC RPI Lite - SMT Preproduction Bringup](VMAC%20RPI%20Lite%20-%20SMT%20Preproduction%20Bringup.jpeg)
+- [VMAC RPI Lite Blank Board](VMAC%20RPI%20Lite%20Blank%20Board.jpg)
+- [VMAC RPI Lite RCA Connectors](VMAC%20RPI%20Lite%20RCA%20Connectors.jpeg)
+- [VMAC RPI Lite with PI Zero flush to board](VMAC%20RPI%20Lite%20with%20PI%20Zero%20flush%20to%20board.jpeg)
+- [VMAC RPI Lite with PI Zero on Headers](VMAC%20RPI%20Lite%20with%20PI%20Zero%20on%20Headers.jpeg)
+
+## Repository notes
+
 **VMAC Video Matrix Audio Controller**
 
 ------------
@@ -7,7 +39,7 @@ This folder contains applicable datasheets and VMAC design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +55,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · VMAC Video Matrix Audio Controller
