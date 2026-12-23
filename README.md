@@ -2,6 +2,12 @@
 
 The VMAC v3 PiHat ifeatures FOUR A/V inputs and ONE A/V output, complete with OSD (On Screen Display).
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/vmac/) · [Code docs](https://docs.ditronix.net/code/VMAC-Video-Matrix-Audio-Controller/) · [GitHub Wiki](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki)
+<!-- /ditronix-guide-links -->
+
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
 Based on the original HAMKit VMAC AV PiHat v2.4, it is a small board which provides a very flexible Audio and Video Switching Matrix, with on-board DTMF Decoder, OSD Graphics, Video Signal Detectors and EEPROM.
