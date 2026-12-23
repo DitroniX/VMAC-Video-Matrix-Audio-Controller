@@ -66,3 +66,21 @@ Additional information, and other technical details on this project, may be foun
 ---
 
 DitroniX · STEM technology for the community · VMAC Video Matrix Audio Controller
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="2018-06-04%2014.33.02.jpg" alt="2018-06-04 14.33.02" width="180" loading="lazy">](2018-06-04%2014.33.02.jpg)<br>[2018-06-04 14.33.02.jpg](2018-06-04%2014.33.02.jpg) | [<img src="2018-06-22%2021.23.11.jpg" alt="2018-06-22 21.23.11" width="180" loading="lazy">](2018-06-22%2021.23.11.jpg)<br>[2018-06-22 21.23.11.jpg](2018-06-22%2021.23.11.jpg) | [<img src="HAMKit-VMAC-PiHat-v2.4-on-Pi3.jpg" alt="HAMKit-VMAC-PiHat-v2.4-on-Pi3" width="180" loading="lazy">](HAMKit-VMAC-PiHat-v2.4-on-Pi3.jpg)<br>[HAMKit-VMAC-PiHat-v2.4-on-Pi3.jpg](HAMKit-VMAC-PiHat-v2.4-on-Pi3.jpg) |
+| [<img src="HAMKit-VMAC-PiHat-v2.4.jpg" alt="HAMKit-VMAC-PiHat-v2.4" width="180" loading="lazy">](HAMKit-VMAC-PiHat-v2.4.jpg)<br>[HAMKit-VMAC-PiHat-v2.4.jpg](HAMKit-VMAC-PiHat-v2.4.jpg) | [<img src="VMAC%20ESP32%20and%20Expansion%20Prototype.jpg" alt="VMAC ESP32 and Expansion Prototype" width="180" loading="lazy">](VMAC%20ESP32%20and%20Expansion%20Prototype.jpg)<br>[VMAC ESP32 and Expansion Prototype.jpg](VMAC%20ESP32%20and%20Expansion%20Prototype.jpg) | [<img src="VMAC%20ESP32%20Expansion%20Prototype.jpg" alt="VMAC ESP32 Expansion Prototype" width="180" loading="lazy">](VMAC%20ESP32%20Expansion%20Prototype.jpg)<br>[VMAC ESP32 Expansion Prototype.jpg](VMAC%20ESP32%20Expansion%20Prototype.jpg) |
+| [<img src="VMAC%20ESP32%20Prototype.jpg" alt="VMAC ESP32 Prototype" width="180" loading="lazy">](VMAC%20ESP32%20Prototype.jpg)<br>[VMAC ESP32 Prototype.jpg](VMAC%20ESP32%20Prototype.jpg) | [<img src="VMAC%20PiHat%20Final%20Beta%20Testing.jpg" alt="VMAC PiHat Final Beta Testing" width="180" loading="lazy">](VMAC%20PiHat%20Final%20Beta%20Testing.jpg)<br>[VMAC PiHat Final Beta Testing.jpg](VMAC%20PiHat%20Final%20Beta%20Testing.jpg) | [<img src="VMAC%20PiHat%20Prototype%20Testing.jpg" alt="VMAC PiHat Prototype Testing" width="180" loading="lazy">](VMAC%20PiHat%20Prototype%20Testing.jpg)<br>[VMAC PiHat Prototype Testing.jpg](VMAC%20PiHat%20Prototype%20Testing.jpg) |
+| [<img src="VMAC%20RPI%20Lite%20-%20SMT%20Preproduction%20Bringup.jpeg" alt="VMAC RPI Lite - SMT Preproduction Bringup" width="180" loading="lazy">](VMAC%20RPI%20Lite%20-%20SMT%20Preproduction%20Bringup.jpeg)<br>[VMAC RPI Lite - SMT Preproduction Bringup.jpeg](VMAC%20RPI%20Lite%20-%20SMT%20Preproduction%20Bringup.jpeg) | [<img src="VMAC%20RPI%20Lite%20Blank%20Board.jpg" alt="VMAC RPI Lite Blank Board" width="180" loading="lazy">](VMAC%20RPI%20Lite%20Blank%20Board.jpg)<br>[VMAC RPI Lite Blank Board.jpg](VMAC%20RPI%20Lite%20Blank%20Board.jpg) | [<img src="VMAC%20RPI%20Lite%20RCA%20Connectors.jpeg" alt="VMAC RPI Lite RCA Connectors" width="180" loading="lazy">](VMAC%20RPI%20Lite%20RCA%20Connectors.jpeg)<br>[VMAC RPI Lite RCA Connectors.jpeg](VMAC%20RPI%20Lite%20RCA%20Connectors.jpeg) |
+| [<img src="VMAC%20RPI%20Lite%20with%20PI%20Zero%20flush%20to%20board.jpeg" alt="VMAC RPI Lite with PI Zero flush to board" width="180" loading="lazy">](VMAC%20RPI%20Lite%20with%20PI%20Zero%20flush%20to%20board.jpeg)<br>[VMAC RPI Lite with PI Zero flush to board.jpeg](VMAC%20RPI%20Lite%20with%20PI%20Zero%20flush%20to%20board.jpeg) | [<img src="VMAC%20RPI%20Lite%20with%20PI%20Zero%20on%20Headers.jpeg" alt="VMAC RPI Lite with PI Zero on Headers" width="180" loading="lazy">](VMAC%20RPI%20Lite%20with%20PI%20Zero%20on%20Headers.jpeg)<br>[VMAC RPI Lite with PI Zero on Headers.jpeg](VMAC%20RPI%20Lite%20with%20PI%20Zero%20on%20Headers.jpeg) |  |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
