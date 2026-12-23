@@ -10,7 +10,7 @@ Use this folder to explore the code and firmware for **VMAC Video Matrix Audio C
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/vmac/) · [GitHub Wiki](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki)
+[Project overview](https://docs.ditronix.net/projects/vmac/) · [GitHub Wiki](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 This folder currently contains documentation. There are no example source files in this folder.

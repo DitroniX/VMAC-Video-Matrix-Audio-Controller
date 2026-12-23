@@ -5,7 +5,7 @@ The VMAC v3 PiHat ifeatures FOUR A/V inputs and ONE A/V output, complete with OS
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/vmac/) · [Code docs](https://docs.ditronix.net/code/VMAC-Video-Matrix-Audio-Controller/) · [GitHub Wiki](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki)
+[Project overview](https://docs.ditronix.net/projects/vmac/) · [Code docs](https://docs.ditronix.net/code/VMAC-Video-Matrix-Audio-Controller/) · [GitHub Wiki](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/VMAC-Video-Matrix-Audio-Controller/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
